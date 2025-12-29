@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký sinh viên mới</title>
+</head>
+<body>
+    <h2>Đăng ký sinh viên mới</h2>
+    <form>
+        <div>    
+            <label for="Fullname">Họ và tên</label>
+            <input type="text" id="Fullname" name="Fullname" value="Nguyễn Văn An">
+        </div>
+            <br>
+        <div>    
+            <label for="Age">Ngày sinh đầy đủ</label>
+            <input type="date" id="Age" name="Age" value="2005-03-15">
+        </div>
+            <br>
+        <div>
+            <label for="monthyear">Tháng và năm nhập học</label>
+            <input type="month" id="monthyear" name="monthyear" value="2023-09">
+        </div>
+            <br>
+        <div>
+            <label for="studytime">Thời gian học</label>
+            <input type="time" id="studytime" name="studytime" value="08:00">
+        </div>
+        <br>
+        <div>
+            <label for="gender">Giới tính</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Nam</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Nữ</label>
+            <input type="radio" id="other" name="gender" value="other" checked>
+            <label for="other">Khác</label>
+        </div>
+        <br>
+        <div>
+            <label for="EMAIL">Email sinh viên</label>
+            <input type="email" id="EMAIL" name="EMAIL" value="sinhvien@university.edu.vn">
+        </div>
+        <br>
+        <div>
+            <label for="password">Mật khẩu</label>
+            <input type="password" id="password" name="password" value="16923456789">
+        </div>
+        <br>
+        <div>
+            <label for="introduction">Mục tiêu học tập</label>
+            <textarea id="introduction" name="introduction" rows="5" cols="40">Muốn trở thành lập trình viên giỏi và đóng góp cho xã hội</textarea>
+        </div>
+        <br>
+        <div>
+            <label for="campus">Cơ sở</label>
+            <select id="campus" name="campus">
+                <option value="HN" selected>Hà Nội</option>
+                <option value="HCM">Hồ Chí Minh</option>
+                <option value="DN">Đà Nẵng</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="avatar">Ảnh thẻ sinh viên</label>
+            <input type="file" id="avatar" name="avatar">
+        </div>
+        <br>
+        <div>
+            <label for="subjects">Môn học yêu thích</label>
+            <input type="checkbox" id="math" name="subjects" value="math" checked>
+            <label for="math">Toán học</label>
+            <input type="checkbox" id="programming" name="subjects" value="programming" checked>
+            <label for="programming">Lập trình</label>
+            <input type="checkbox" id="english" name="subjects" value="english">
+            <label for="english">Tiếng Anh</label>
+            <input type="checkbox" id="physics" name="subjects" value="physics">
+            <label for="physics">Vật lý</label>
+        </div>
+        <br>
+        <div>
+            <label for="progress">Tiến đọ học tập</label>
+            <input type="range" id="progress" name="progress" min="0" max="100" value="65">
+        </div>
+        <br>
+        <div>
+            <label for="year">Năm học thứ</label>
+            <input type="number" id="year" name="year" min="1" max="5" value="2">
+        </div>
+        <br>
+        <div>
+            <label for="searchcourse">Tìm kiếm khóa học</label>
+            <input type="search" id="searchcourse" name="searchcourse" value="Khoa học máy tính">
+        </div>
+        <br>
+        <label for="color">Màu sắc yêu thích</label>
+        <input type="color" id="color" name="color">
+        <br><br>
+        <input type="button" value="Hủy">
+        <input type="reset" value="Làm mới">
+        <input type="submit" value="Gửi">
+    </form>
+</body>
+</html>

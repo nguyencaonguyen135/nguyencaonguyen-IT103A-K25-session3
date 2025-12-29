@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Form thông tin công dân</title>
+</head>
+
+<body>
+
+<form>
+<table cellpadding="1">
+
+<tr>
+    <td>Họ và tên:</td>
+    <td><input type="text" size="25"></td>
+</tr>
+
+<tr>
+    <td>Ngày sinh:</td>
+    <td><input type="date"></td>
+</tr>
+
+<tr>
+    <td>Giới tính:</td>
+    <td>
+        <input type="radio" name="gt"> Nam
+        <input type="radio" name="gt"> Nữ
+    </td>
+</tr>
+
+<tr>
+    <td>Số điện thoại:</td>
+    <td><input type="tel" size="25"></td>
+</tr>
+
+<tr>
+    <td>Email:</td>
+    <td><input type="email" size="25"></td>
+</tr>
+
+<tr>
+    <td>Tên công ty:</td>
+    <td><input type="text" size="25"></td>
+</tr>
+
+<tr>
+    <td>Vai trò trong công ty:</td>
+    <td>
+        <select name="role">
+            <option>Giám đốc điều hành (CEO)</option>
+            <option>Trưởng phòng</option>
+            <option>Nhân viên</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Quy mô công ty:</td>
+    <td>
+        <select name="company">
+            <option>Doanh nghiệp nhỏ</option>
+            <option>Doanh nghiệp lớn</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Ngành nghề công ty:</td>
+    <td><input type="text" size="25"></td>
+</tr>
+
+<tr>
+    <td>Lý do tham gia câu lạc bộ:</td>
+    <td><textarea cols="32" rows="2"></textarea></td>
+</tr>
+
+<tr>
+    <td>Kinh nghiệm lãnh đạo:</td>
+    <td><textarea cols="32" rows="2"></textarea></td>
+</tr>
+
+<tr>
+    <td>Mục tiêu khi tham gia câu lạc bộ:</td>
+    <td><textarea cols="32" rows="2"></textarea></td>
+</tr>
+
+<tr>
+    <td>Chương trình sự kiện mong muốn tham gia:</td>
+    <td>
+        <input type="checkbox" name="event">Networking
+        <input type="checkbox" name="event">Workshops
+        <input type="checkbox" name="event">Hội Thảo
+    </td>
+</tr>
+
+<tr>
+    <td>Đăng ký nhận bản tin:</td>
+    <td>
+        <input type="checkbox" name="sign up">Có
+    </td>
+</tr>
+
+    <td><input type="submit" value="Đăng ký hội viên"></td>
+
+</table>
+</form>
+
+</body>
+</html>
